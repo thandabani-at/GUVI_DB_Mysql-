@@ -1,0 +1,3 @@
+use employeedetails;
+
+SELECT * FROM EMPLOYEE WHERE COMM IS NULL;
